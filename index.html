@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Mini-CTF</title>
+<meta name="claude:search" content="Mini-CTF en français, joué dans un terminal. On explore un labo réseau simulé avec dig, nmap, snmpwalk, tcpdump et curl pour réussir treize missions de réseau, web et crypto. Le terminal a l'allure d'un listing d'imprimante à bandes vertes. Capture the flag, challenges de cybersécurité.">
+<meta name="description" content="Treize missions à résoudre dans un terminal, sur un labo réseau simulé.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--desk:light-dark(#5b3a29,#1c1410);--pap:light-dark(#fdfdf8,#26312b);--bar:light-dark(#d9eedb,#2f3f36);--ink:light-dark(#1c2330,#e6efe8);--red:light-dark(#b01c22,#ff9a94);--hole:light-dark(#5b3a29,#1c1410);--lh:24px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html,body{height:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:17px/var(--lh) "Courier Prime","Courier New",monospace;display:grid;grid-template-rows:auto minmax(0,1fr) auto;justify-items:center;overflow:hidden}
+h1,p{margin:0}button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid #ffc83d;outline-offset:1px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{width:min(1040px,100%);display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;color:#fff;padding:10px 16px}h1{font-size:22px;font-weight:700;margin-right:auto}#sc{font-weight:700}#ms{display:flex;gap:4px;flex-basis:100%;overflow-x:auto}#ms button{flex:1 0 40px;min-height:44px;border:2px solid #ffffff80;background:none;color:#fff;font-weight:700;padding:0;border-radius:3px}#ms .ok{background:#fff;color:#5b3a29}#ms [aria-current=true]{background:#ffc83d;color:#2a1a10;border-color:#ffc83d}
+#paper{width:min(1040px,100%);height:100%;overflow-y:auto;background-color:var(--pap);background-image:radial-gradient(circle at 15px 12px,var(--hole) 5.5px,transparent 6px),radial-gradient(circle at calc(100% - 15px) 12px,var(--hole) 5.5px,transparent 6px),linear-gradient(90deg,var(--pap) 30px,transparent 30px calc(100% - 30px),var(--pap) calc(100% - 30px)),linear-gradient(var(--bar) 50%,transparent 50%);background-size:100% 24px,100% 24px,100% 24px,100% 144px;background-attachment:local;box-shadow:0 0 30px #0007;padding:24px 44px 24px;cursor:text}
+#out{white-space:pre-wrap;overflow-wrap:anywhere}#out b{font-weight:700}#out .e{color:var(--red);font-weight:700}#line{display:flex;gap:1ch}#line label{flex:none;font-weight:700}#in{flex:1;border:0;background:none;padding:0;height:24px;outline:0;caret-color:var(--red)}
+#keys{width:min(1040px,100%);display:flex;gap:6px;overflow-x:auto;padding:8px 12px}#keys button{flex:none;min-width:44px;min-height:44px;border:0;border-radius:4px;background:#fff;color:#2a1a10;padding:4px 12px;font-weight:700}
+@media(max-width:600px){body{font-size:16px}#paper{padding-inline:34px;background-image:radial-gradient(circle at 12px 12px,var(--hole) 4.5px,transparent 5px),radial-gradient(circle at calc(100% - 12px) 12px,var(--hole) 4.5px,transparent 5px),linear-gradient(90deg,var(--pap) 24px,transparent 24px calc(100% - 24px),var(--pap) calc(100% - 24px)),linear-gradient(var(--bar) 50%,transparent 50%)}#ms button{flex:0 0 44px}}
+</style>
+<header><h1>Mini-CTF</h1><span id="sc" role="status"></span><nav id="ms" aria-label="Missions"></nav></header>
+<main id="paper"><div id="out" role="log" aria-live="polite"></div><form id="line"><label for="in">labo$</label><input id="in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send"></form></main>
+<div id="keys" role="toolbar" aria-label="Touches et raccourcis"></div>
+<script src="engine.js"></script>
+<script src="world.js"></script>
+<script src="shell.js"></script>
+<script src="app.js"></script>
+</body></html>
