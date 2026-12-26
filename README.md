@@ -2,6 +2,8 @@
 
 Treize missions à résoudre dans un terminal, sur un labo réseau simulé.
 
+**[Essayer en ligne](https://david-f6.github.io/mini-ctf/)**
+
 ## Les missions
 
 - **Réseau** : enregistrement TXT, transfert de zone, port caché, résumé de routes, SNMP et mot de passe Cisco, liste d'accès, capture HTTP, exfiltration ICMP, voisin OSPF
